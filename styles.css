@@ -1,0 +1,106 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
+
+/* Navbar Styling */
+#navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #222;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 1rem 0;
+  z-index: 1000;
+}
+
+#navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+#navbar a:hover {
+  color: #00bcd4;
+}
+
+/* Welcome Section */
+#welcome-section {
+  height: 100vh; /* Full viewport height */
+  background: linear-gradient(135deg, #0d47a1, #1976d2);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+#welcome-section h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+/* Projects Section */
+#project-section {
+  padding: 6rem 2rem 2rem;
+  background-color: #f5f5f5;
+  text-align: center;
+}
+
+#project-section h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.project-tile {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  display: inline-block;
+  margin: 1rem;
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.project-tile:hover {
+  transform: scale(1.05);
+}
+
+.project-tile img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.project-tile p {
+  padding: 1rem;
+  background-color: #eee;
+  font-weight: bold;
+}
+
+/* Media Query */
+@media (max-width: 600px) {
+  #navbar {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  #welcome-section h1 {
+    font-size: 2rem;
+  }
+
+  #project-section {
+    padding-top: 8rem;
+  }
+}
